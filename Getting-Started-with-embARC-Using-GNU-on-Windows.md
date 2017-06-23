@@ -6,7 +6,7 @@ The ARC EM Starter Kit is an FPGA-based solution for rapid software development,
 -   [Downloading and Installing](#downl)
 -   [Building and Running Your First Example](#buildandrun)
 
-For Linux instructions, see [Getting Started with embARC Using GNU on Linux](gst_gnu_linux.html).
+For Linux instructions, see [Getting Started with embARC Using GNU on Linux](Getting-Started-with-embARC-Using-GNU-on-Windows).
 
 Downloading and Installing
 --------------------------
