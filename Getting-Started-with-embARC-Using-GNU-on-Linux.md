@@ -3,8 +3,8 @@ Getting Started with embARC Using GNU on Linux
 
 The ARC EM Starter Kit is an FPGA-based solution for rapid software development, code porting, software debugging, and profiling, preloaded with images for the ARC EM Family of processors: EM4 and EM6 on EMSK v1.1, EM5D and EM7D on EMSK v2.0 and v2.1, EM9D and EM11D on EMSK v2.2. It can be extended using Digilent® Peripheral Modules (Pmods™).
 
--   [Downloading and Installing](#ux_gnu_dl)
--   [Building and Running Your First Example](#ux_gnu_buildrun)
+-   [Downloading and Installing](#downloading-and-installing)
+-   [Building and Running Your First Example](#building-and-running-your-first-example)
 
 For Windows® instructions, see [Getting Started with embARC Using GNU on Windows](gst_gnu_win.html).
 
