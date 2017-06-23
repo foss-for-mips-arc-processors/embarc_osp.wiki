@@ -1,8 +1,8 @@
 Getting Started with the EM Starter Kit
 =======================================
 
-- [Supported Hardware](#Supported-Hardware)
-- [Setting Up the ARC EM Starter Kit](#Setting-Up-the-ARC-EM-Starter-Kit)
+- [Supported Hardware](#supported-hardware)
+- [Setting Up the ARC EM Starter Kit](#setting-up-the-arc-em-starter-kit)
 
 ------------------------------------------------------------------------
 
