@@ -17,7 +17,7 @@ This section tells you how to download and install the embARC Open Software Plat
 
 1.  To download the embARC Software, visit our [User Forums](https://forums.embarc.org/discussion/52/embarc-open-software-platform-download#latest) section and create an account to access the download location.
 2.  Unzip the software to your preferred location, such as `C:\ARC`.
-    This step creates a subfolder called `embARC`.
+    This step creates a subfolder called `embARC`. \
      ![Installed embARC Directory](images/dir_str.png)
 
 Note: There should be no whitespace in the path to the embARC location. Whitespace causes problems when you build the examples using the provided makefiles.
@@ -26,7 +26,7 @@ Note: There should be no whitespace in the path to the embARC location. Whitespa
 
 Prebuilt versions of the ARC GNU tools are available from the GitHub website.
 
-1.  Download the latest release installer from <https://github.com/foss-for-synopsys-dwc-arc-processors/toolchain/releases>.
+1.  Download the latest release installer from <https://github.com/foss-for-synopsys-dwc-arc-processors/toolchain/releases>. \
      ![GNU Toolchain for ARC Download Page](images/gnu_download.png)
 2.  Run the installer and install the IDE in default location: `C:\arc_gnu`
      **Note:** This location is required for the example scripts to run properly.
@@ -48,7 +48,7 @@ This demo uses the following:
 
 It is also a good simple test to confirm that the temperature sensor module is working and that your debugger connection is working correctly.
 
-This tutorial assumes that you have set up the EMSK hardware and installed PuTTY or equivalent, as described in [Setting up the EM Starter Kit](gst_emsk.html#hwsetup).
+This tutorial assumes that you have set up the EMSK hardware and installed PuTTY or equivalent, as described in [Setting up the EM Starter Kit](Getting-Started-with-the-EM-Starter-Kit).
 
 ### Using the IDE
 
