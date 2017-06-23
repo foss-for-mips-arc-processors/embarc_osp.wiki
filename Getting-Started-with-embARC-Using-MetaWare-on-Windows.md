@@ -8,7 +8,7 @@ This page tells how to get started with the MetaWare Development Toolkit or Meta
 -   [Downloading and Installing](#downloading-and-installing)
 -   [Building and Running Your First Example](#building-and-running-your-first-example-with-metaware-or-metaware-lite)
 
-For Linux instructions, see [Getting Started with embARC Using MetaWare on Linux](gst_mw_linux.html).
+For Linux instructions, see [Getting Started with embARC Using MetaWare on Linux](Getting-Started-with-embARC-Using-MetaWare-on-Linux).
 
 Downloading and Installing
 --------------------------
