@@ -10,6 +10,6 @@
 
 * [[embARC Application Notes]]
 
-# FAQ
+# FAQs
 
-* [embARC Software FAQ](https://www.embarc.org/faq.html)
+* [[embARC Software FAQs]]
