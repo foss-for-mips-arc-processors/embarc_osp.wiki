@@ -18,6 +18,6 @@ Latest prebuilt version of the embARC Open Software Platform can be downloaded f
 
 * [[embARC Application Notes]]
 
-# FAQ
+# FAQs
 
-* [embARC Software FAQ](https://www.embarc.org/faq.html)
+* [[embARC Software FAQs]]
