@@ -116,9 +116,9 @@ The embARC Software includes a folder called `example` containing all the source
 
 #### Building the Example
 
-1.  Open a Linux terminal, and install the minicom tool if it is not already installed, you can also use other UART terminal tools such as putty or ckermit.
-     For information on how to use the minicom tool, see [How to use Minicom](https://help.ubuntu.com/community/Minicom).
-2.  Open minicom with UART/COM port where you connected the USB JTAG cable.
+1.  Open a Linux terminal, and install the *minicom* tool if it is not already installed, you can also use other UART terminal tools such as *putty* or *ckermit*.
+     For information on how to use the **minicom** tool, see [How to use Minicom](https://help.ubuntu.com/community/Minicom).
+2.  Open **minicom** with UART/COM port where you connected the USB JTAG cable.
      ![minicom Startup Screen](images/minicom_launch.png)
 3.  Open another Linux terminal, and `cd` to the Contiki sensor example folder: `<embARC ROOT>/example/emsk/contiki/sensor`. ![Changing to the Sensor Example Folder](images/linux_cd_to_sensor.png)
 4.  Type the following command to build the Contiki sensor example for ARC EM11D on the EMSK v2.2: `make BD_VER=22 CUR_CORE=arcem11d TOOLCHAIN=gnu`
