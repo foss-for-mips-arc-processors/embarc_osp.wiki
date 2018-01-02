@@ -3,6 +3,7 @@ A set of getting started guides for different combinations of development tools 
 # Get Started with Different Boards
 
 - [Getting Started with the EM Starter Kit](Getting-Started-with-the-EM-Starter-Kit)
+- [Getting Started with the HS Development Kit](Getting-Started-with-the-HS-Development-Kit)
 
 # Get Started in Windows Host
 
