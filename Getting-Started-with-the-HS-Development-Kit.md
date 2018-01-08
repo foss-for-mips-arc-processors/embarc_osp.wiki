@@ -1,5 +1,8 @@
-Getting Started with the HS Development Kit
-=======================================
+- [Supported Hardware](#supported-hardware)
+- [Supported Peripheral Modules](#supported-peripheral-modules)
+- [Setting Up the ARC HS Development Kit](#setting-up-the-arc-hs-development-kit)
+
+------------------------------------------------------------------------
 
 ### Supported Hardware
 
