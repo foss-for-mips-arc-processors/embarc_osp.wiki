@@ -14,13 +14,15 @@ The embARC OSP includes drivers, operating systems, middleware, and utilities po
 FreeRTOS is a scalable, compact and reliable operating system that is extremely popular among embedded software developers. Accompanying middleware and utilities include the TCP/IP stack lwIP, file system fatfs as well as TLS/DTLS, MQTT, CoAP, libcoap and LWM2M IoT protocol implementations.
 
 # [Tools](embARC-Development-Tools-Introduction)
-Free software development tools built on the open-source Eclipse IDE and GNU toolchain are available for use with the embARC Open Software Platform, giving developers a flexible software environment with an IDE, compiler, debugger and utilities that are familiar to embedded developers.
+Free software development tools built on the open-source [Eclipse IDE and GNU toolchain](https://www.synopsys.com/dw/ipdir.php?ds=sw_jtag_gnu) are available for use with the embARC OSP, giving developers a flexible software environment with an IDE, compiler, debugger and utilities that are familiar to embedded developers.
 
-The embARC OSP software is also supported by the commercially-available Synopsys ARC MetaWare Development Toolkit, providing developers the option to use a highly optimized toolchain for maximum code density and performance.
+The embARC OSP software is also supported by the commercially-available [Synopsys ARC MetaWare Development Toolkit](https://www.synopsys.com/dw/ipdir.php?ds=sw_metaware), providing developers the option to use a highly optimized toolchain for maximum code density and performance.
 
 # [ARC EM and HS Processors](http://www.synopsys.com/IP/ProcessorIP/ARCProcessors/Pages/default.aspx)
 [Synopsys' DesignWare ARC processors](http://www.synopsys.com/IP/ProcessorIP/ARCProcessors/Pages/default.aspx) are 32-bit CPUs that SoC designers can optimize for a wide range of uses, from deeply embedded to high-performance host applications in a variety of market segments. 
+
 The [ARC EM processor family](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors/arc-em-family.html) is based on the scalable ARCv2 Instruction Set Architecture (ISA) and is optimized for performance efficiency (DMIPS/mW and DMIPS/mm2). The EM processors are highly-configurable and extensible, enabling designers to implement each core with the optimum combination of performance, code density, area and power consumption for the specific task or application. 
+
 The [ARC HS processor family](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors/arc-hs-family.html) is based on the scalable ARCv2 ISA and is optimized to deliver maximum performance efficiency (DMIPS/mW and DMIPS/mm2) making it ideally suited for embedded applications with high-speed data and signal processing requirements. All HS processors are available in single-, dual- and quad-core configurations.
 
 # [Development Platforms](http://embarc.org/platforms.html)
