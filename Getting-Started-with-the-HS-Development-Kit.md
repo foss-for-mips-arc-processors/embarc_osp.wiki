@@ -34,3 +34,10 @@ The below figures show the placement of various components on HSDK.
 ![ARC HSDK components - Bottom](images/hsdk_components_bottom.png)
 
 *ARC HSDK components - Bottom*
+
+#### 2. Connect Pmods
+
+Connect the PmodWiFi and PmodRF2 as shown below.
+![ARC HSDK Pmod Connections](images/hsdk_pmod_connection.png)
+
+*ARC HSDK Pmod Connections*
