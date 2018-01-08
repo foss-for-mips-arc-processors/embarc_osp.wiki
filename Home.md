@@ -9,19 +9,25 @@ Latest prebuilt version of the embARC Open Software Platform can be downloaded f
 
 # Quick Start
 
-* [[Introduction to embARC OSP]]
-* [[Getting Started with embARC OSP]]
-* [[Creating your first embARC OSP Project]]
-* [Contributing to embARC OSP][link_6]
+- [[Introduction to embARC OSP]]
+    - Brief introduction for embARC OSP software, tools, ARC EM and HS processors and development platforms
+- [[Getting Started with embARC OSP]]
+    - How to get started with different development platforms, host OSes and tools, such as hardware preparation, installing tools, OS setting and running application
+- [[Creating your first embARC OSP Project]]
+    - How to create your first embARC OSP project from downloading embARC OSP source code to preparing your main.c
+- [Contributing to embARC OSP][link_6]
+    - How to contributing to embARC OSP on GitHub
 
 # Advanced Tutorials
 
-* [[embARC Application Notes]]
-* [embARC OSP Documentation][link_1]
+- [[embARC Application Notes]]
+    - Step-by-step instructions to help you get started quickly with embARC
+- [embARC OSP Documentation][link_1]
+    - Documentation containing details of embARC OSP
 
 # FAQs
 
-* [[embARC Software FAQs]]
+- [[embARC Software FAQs]]
 
 --------
 [link_1]: http://embarc.org/embarc_osp/doc/embARC_Document/html/index.html  "embARC OSP Documentation"
