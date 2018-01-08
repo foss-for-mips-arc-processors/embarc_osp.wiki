@@ -23,7 +23,7 @@ The embARC OSP software is also supported by the commercially-available Synopsys
 The [ARC EM processor family](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors/arc-em-family.html) is based on the scalable ARCv2 Instruction Set Architecture (ISA) and is optimized for performance efficiency (DMIPS/mW and DMIPS/mm2). The EM processors are highly-configurable and extensible, enabling designers to implement each core with the optimum combination of performance, code density, area and power consumption for the specific task or application. 
 The [ARC HS processor family](https://www.synopsys.com/designware-ip/processor-solutions/arc-processors/arc-hs-family.html) is based on the scalable ARCv2 ISA and is optimized to deliver maximum performance efficiency (DMIPS/mW and DMIPS/mm2) making it ideally suited for embedded applications with high-speed data and signal processing requirements. All HS processors are available in single-, dual- and quad-core configurations.
 
-# [Development Platforms]
+# [Development Platforms](http://embarc.org/platforms.html)
 ## [ARC EM Starter Kit](embARC-Development-Board-EMSK-Introduction)
 The embARC Open Software Platform has been ported to Synopsys' ARC EM Starter Kit, a low-cost, versatile software development board consisting of pre-installed FPGA images of ARC EM Processors with peripherals and a software package. The ARC EM Starter Kit enables rapid software development, code porting, software debugging, and profiling for the EM4, EM6, EM5D, EM7D, EM9D and EM11D processors.
 
