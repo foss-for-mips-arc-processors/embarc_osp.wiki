@@ -1,6 +1,3 @@
-Getting Started with the EM Starter Kit
-=======================================
-
 - [Supported Hardware](#supported-hardware)
 - [Setting Up the ARC EM Starter Kit](#setting-up-the-arc-em-starter-kit)
 
@@ -12,7 +9,7 @@ The ARC EM Starter Kit is an FPGA-based solution for rapid software development,
 
 #### Supported Versions
 
-EMSK 1.1 and later are supported.
+EMSK 1.1, 2.2 and 2.3 are supported.
 
 For information on how to determine your EM Starter Kit version, see [Setting Up the ARC EM Starter Kit](#hwsetup).
 
