@@ -41,3 +41,19 @@ Connect the PmodWiFi and PmodRF2 as shown below.
 ![ARC HSDK Pmod Connections](images/hsdk_pmod_connection.png)
 
 *ARC HSDK Pmod Connections*
+
+#### 3. Configure DIP Switches
+
+The HSDK boot switches are shown below. There are multiple configurations, such as boot mirror, boot image location, boot start mode, core selection and multi-core mode. For example, the configurations in the following picture are boot image location: 0x1 (internal ROM), boot start mode: generate cpu_start autonomously after reset, core selection: 0x0 (HS38X4_0), and multi-core mode: 0x0 (signal-core). For complete HSDK information, see the *HS Development Kit User's Guide* provided with the HSDK.
+![ARC HSDK DIP Switch Settings](images/hsdk_dip_settings.png)
+
+*ARC HSDK DIP Switch Settings*
+
+#### 4. Connect HSDK to Development Host
+
+1. Connect USB cable to the HSDK mini-USB connector and to the USB port on your development host. If using the Ashling Opella-XD for ARC Debug Probe or Digilent JTAG-HS2 Probe, connect it to the right connector. 
+2. Connect the power supply to the board and to the power outlet.
+3. Install the Digilent Adept software from [Digilent Adept 2 Website](http://store.digilentinc.com/digilent-adept-2-download-only/).
+![ARC HSDK Debug Interface](images/hsdk_debug_interface.png)
+
+*ARC HSDK Debug Interface*
