@@ -57,3 +57,34 @@ The HSDK boot switches are shown below. There are multiple configurations, such 
 ![ARC HSDK Debug Interface](images/hsdk_debug_interface.png)
 
 *ARC HSDK Debug Interface*
+
+#### 5. Set Up Serial Terminal Connection to HSDK
+
+You can use any terminal emulation program to view UART output from the EMSK. The USB connection provides both the debug channel and RS232 transport. The PC chooses an available COM port when the USB cable is connected.
+
+This section provides instructions for [Tera Term](http://ttssh2.osdn.jp/index.html.en). An alternative is [PuTTY](http://www.putty.org).
+
+##### a. Determine Which COM Port the HSDK Is Using
+
+- Open the Windows **Control Panel** and select **Device Manager**.
+- Expand **Ports (COM and LPT)** in the list and select **USB Serial Port (COM x)**.
+- Note the COM port number.
+     For example, in the following image, the HSDK is using COM4. \
+     ![Determining COM Port Number](images/com_4.png)
+
+##### b. Configure Tera Term
+
+- If it is not already installed, download [Tera Term](http://ttssh2.osdn.jp/index.html.en).
+- Launch Tera Term. Select **Serial** in **Setup**. Choose the appropriate COM port string in **Port** and `115200` in **Baud rate**. Click **OK** to set the port configuration.
+- Enter `115200` under Speed.
+- You can optionally save your settings so they can be easily retrieved.
+- Select **New connection** in **File** and choose the appropriate COM in **Serial**. 
+  ![Tera Term Configuration](images/teraterm_config.png)
+
+#### 6. Test the Serial Output
+
+- Press the "RESET" button on the HSDK board to reset the board.
+- Confirm that you can see the header and self-test message printed to the console. \
+  ![Board Self-Test](images/hsdk_selftest.png)
+
+
