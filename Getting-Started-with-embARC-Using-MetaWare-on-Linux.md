@@ -1,5 +1,5 @@
-Getting Started with embARC Using MetaWare on Linux
-===================================================
+### Note: This page is only available for embARC 2017.03.
+---------------------------------------------------------
 
 The ARC EM Starter Kit is an FPGA-based solution for rapid software development, code porting, software debugging, and profiling, preloaded with images for the ARC EM Family of processors: EM4 and EM6 on EMSK v1.1, EM5D and EM7D on EMSK v2.0 and v2.1, EM9D and EM11D on EMSK v2.2. It can be extended using Digilent® Peripheral Modules (Pmods™).
 

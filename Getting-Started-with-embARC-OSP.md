@@ -7,6 +7,7 @@ A set of getting started guides for different combinations of development tools 
 
 # Get Started in Windows Host
 
+The following pages are available for embARC 2017.03.
 - [Getting Started with embARC Software with GNU Tools](Getting-Started-with-embARC-Using-GNU-on-Windows)
 - [Getting Started with embARC Software with MetaWare Tools](Getting-Started-with-embARC-Using-MetaWare-on-Windows)
 
