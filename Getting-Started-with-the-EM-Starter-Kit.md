@@ -1,5 +1,7 @@
 - [Supported Hardware](#supported-hardware)
+- [Supported Peripheral Modules](#supported-peripheral-modules)
 - [Setting Up the ARC EM Starter Kit](#setting-up-the-arc-em-starter-kit)
+- [Compatibility Matrix for embARC Examples](#compatibility-matrix-for-embarc-examples)
 
 ------------------------------------------------------------------------
 
@@ -85,3 +87,8 @@ This section provides instructions for the PuTTY application; an open-source alt
 - Confirm that you can see the header and self-test message printed to the console. \
   ![Board Self-Test](images/selftest.png)
 
+------------------------------------------------------------------------
+
+### Compatibility Matrix for embARC Examples
+
+Please see the examples applicable to EMSK in [embARC Compatibility Matrix](http://embarc.org/embarc_osp/doc/embARC_Document/html/page_example_compatibility_matrix.html).

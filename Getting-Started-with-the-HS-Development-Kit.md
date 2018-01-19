@@ -1,6 +1,7 @@
 - [Supported Hardware](#supported-hardware)
 - [Supported Peripheral Modules](#supported-peripheral-modules)
 - [Setting Up the ARC HS Development Kit](#setting-up-the-arc-hs-development-kit)
+- [Compatibility Matrix for embARC Examples](#compatibility-matrix-for-embarc-examples)
 
 ------------------------------------------------------------------------
 
@@ -87,4 +88,8 @@ This section provides instructions for [Tera Term](http://ttssh2.osdn.jp/index.h
 - Confirm that you can see the header and self-test message printed to the console. \
   ![Board Self-Test](images/hsdk_selftest.png)
 
+------------------------------------------------------------------------
 
+### Compatibility Matrix for embARC Examples
+
+Please see the examples applicable to HSDK in [embARC Compatibility Matrix](http://embarc.org/embarc_osp/doc/embARC_Document/html/page_example_compatibility_matrix.html).
