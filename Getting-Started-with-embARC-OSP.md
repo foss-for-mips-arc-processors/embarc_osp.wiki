@@ -13,5 +13,6 @@ The following pages are available for embARC 2017.03.
 
 # Get Started in Linux Host
 
+The following pages are available for embARC 2017.03.
 - [Getting Started with embARC Software with GNU Tools](Getting-Started-with-embARC-Using-GNU-on-Linux)
 - [Getting Started with embARC Software with MetaWare Tools](Getting-Started-with-embARC-Using-MetaWare-on-Linux)

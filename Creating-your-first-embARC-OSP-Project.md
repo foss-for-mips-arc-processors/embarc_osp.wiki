@@ -50,6 +50,7 @@
     |   BOARD       |       Description              |
     | ------------  | ------------------------------ |
     |   emsk        | EM Starter Kit                 |
+    |   hsdk        | HS Development Kit             |
     |   axs         | AXS Board                      |
     |   nsim        | DesignWare ARC nSIM simulator  |
 
@@ -61,6 +62,7 @@
     |   BOARD       |  Location of the definition of BD_VER |
     | ------------  | ------------------------------------- |
     |   emsk        | board/emsk/emsk.mk                    |
+    |   hsdk        | board/hsdk/hsdk.mk                    |
     |   axs         | board/axs/axs.mk                      |
     |   nsim        | board/nsim/nsim.mk                    |
 
@@ -68,6 +70,7 @@
     - Users of EMSK version 2.0, 2.1 and 2.2 boards will need to first upgrade the firmware version to 2.3 in order to use embARC OSP.
     - Users of EMSK version 1.0 will need to upgrade the firmware version to 1.1.
     - New firmware versions for EMSK 1.X and 2.X hardware can be obtained from [here] (https://www.synopsys.com/cgi-bin/dwarcsw/req1.cgi)
+  - For the *hsdk* board, one version is supported: 1.0. The optional value of *BD_VER* is *10*. The default value of *BD_VER* for the *hsdk* board is *10*.
   - For the *axs* board, one version is supported: 103. The optional value of *BD_VER* is *103*. The default value of *BD_VER* for the *axs* board is *103*.
   - For the *nsim* board, only one version is supported: 1506. The optional value of *BD_VER* is *1506*. The default value of *BD_VER* for the *nsim* board is *1506*.
   - For example, `make BOARD=emsk BD_VER=22` selects *2.2* as the EMSK target board version.
@@ -92,6 +95,16 @@
     |   arcem7d    | ARC EM7D core          |
     |   arcem9d    | ARC EM9D core          |
     |   arcem11d   | ARC EM11D core         |
+
+  - For <em>hsdk - 10</em>, the default value of this option is defined in **board/hsdk/configs/10/core_config.mk**.
+  - Optional values for <em>hsdk - 10</em>; default value is *archs38_c0*.
+
+    |   CUR_CORE   |       Description      |
+    | ------------ | ---------------------- |
+    |   archs38_c0 | ARC HS38x4 core 0      |
+    |   archs38_c1 | ARC HS38x4 core 1      |
+    |   archs38_c2 | ARC HS38x4 core 2      |
+    |   archs38_c3 | ARC HS38x4 core 3      |
 
   - For <em>axs - 103</em>, the default value of this option is defined in **board/axs/configs/103/core_config.mk**.
   - Optional values for <em>axs - 103</em>; default value is *archs36*.
@@ -123,7 +136,7 @@
   - Through this option, you can choose the tcf file you provided by this option for specified board and core configuration.
   - The the tcf file you provided by this option must use absolute file path or relative file path(relative to where your application makefile located).
   - Currently, this option is not supported in nsim-1506 board, but supported in other boards.
-  - For example, when the current board and core is emsk 2.3 arcem7d, then you can pass your own tcf file to replace the default.
+  - For example, when the current board & core is emsk 2.3 arcem7d, then you can pass your own tcf file to replace the default.
     eg. There is arcem.tcf file in the folder where application's makefile located, you can run **gmake BD_VER=23 CUR_CORE=arcem7d TCF=arcem.tcf** to do this.
   - When you specify you own tcf file, you need to clean the project first before build it.
 
@@ -174,8 +187,7 @@
     |   OS_SEL      |       Description                               |
     | ------------  | ----------------------------------------------- |
     |   freertos    | FreeRTOS Runtime                                |
-    |   contiki     | Contiki Runtime                                 |
-
+    
   - If you leave the *OS_SEL* value blank, such as  `OS_SEL= `, no OS services are selected; just use baremetal runtime.
   - For developing different run-time applications with embARC OSP, it is helpful to review the examples in `<embARC>/example`.
 
