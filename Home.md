@@ -3,6 +3,7 @@ Welcome to the embARC Open Software Platform wiki. This site provides useful Use
 Latest prebuilt version of the embARC Open Software Platform can be downloaded from the [embARC Releases page][link_2].
 
 # News
+- [embARC 2017.12][link_7] is now released.
 - [embARC 2017.03][link_3] is now released.
 - embARC OSP 2016.05 is released at [embARC.org][link_5].
     - We have added new secure communication stacks, support for developing secure applications with ARC SecureShield™ and have also included an example of using Amazon Web Services IoT for cloud connectivity. Go to the [Forums][link_4] to download the latest version now!
@@ -36,3 +37,4 @@ Latest prebuilt version of the embARC Open Software Platform can be downloaded f
 [link_4]: http://forums.embarc.org/ "embARC Forum"
 [link_5]: https://www.embarc.org/ "embARC Website"
 [link_6]: https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/blob/master/.github/CONTRIBUTING.md "Contributing to embARC OSP"
+[link_7]: https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases/tag/2017.12 "embARC OSP 2017.12 Release"
