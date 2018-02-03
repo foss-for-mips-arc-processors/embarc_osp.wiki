@@ -22,7 +22,7 @@ make TOOLCHAIN=gnu BOARD=hsdk BD_VER=10 clean
 make TOOLCHAIN=gnu BOARD=hsdk BD_VER=10
 ```
 
-1. Type the following command to generate BIN file.
+2. Type the following command to generate BIN file.
 
 ```bash
 make TOOLCHAIN=gnu BOARD=hsdk BD_VER=10 bin
