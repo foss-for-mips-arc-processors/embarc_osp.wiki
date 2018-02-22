@@ -28,11 +28,11 @@ The following steps describe the installation of the Eclipse IDE with GNU Toolch
 1.  Download the latest release ARC GNU Toolkit from <https://github.com/foss-for-synopsys-dwc-arc-processors/toolchain/releases>.
 2.  The installer archive file name is `arc_gnu_2015.12_ide_linux_install.tar.gz`. Extract the contents of the archive to the `~/` folder.
 3.  Rename the `arc_gnu_2015.12_ide_linux_install` folder to `arc_gnu`.
-     ![Installed Directory Structure](images/linux_dirstr.png)
+     ![Installed Directory Structure](images/getting_started_with_embarc_osp/gnu_on_linux_2017/linux_dirstr.png)
 4.  Add the ARC GNU toolkit path into your Linux bash configure file (such as `.bashrc`):
-     ![Bash Configure File](images/bash.png)
+     ![Bash Configure File](images/getting_started_with_embarc_osp/gnu_on_linux_2017/bash.png)
 5.  Make sure your `PATH` is set correctly by running `arc-elf32-gcc -v` to see the version of the ARC GNU Toolkit:
-     ![PATH is Correct](images/gnu_path.png)
+     ![PATH is Correct](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_path.png)
 
 ------------------------------------------------------------------------
 
@@ -69,7 +69,7 @@ All IDE projects for EMSK 1.1 are configured to target the ARC EM6 configuration
 
 1.  Open the ARC GNU IDE and use the **Workspace Launcher** to choose `<embARC ROOT>/ide_projects/<emsk_xx>/gnu`, where `<emsk_xx>` stands for the EMSK board version.
     This example uses EMSK 2.2 with ARC GNU IDE, and the workspace is found under `<embARC ROOT>/ide_projects/emsk_22/gnu`.
-     ![Selecting a Workspace](images/linux_ws_launcher.png)
+     ![Selecting a Workspace](images/getting_started_with_embarc_osp/gnu_on_linux_2017/linux_ws_launcher.png)
 2.  Close the **Welcome** perspective if it appears.
 3.  Select **File \> Import...**.
 4.  Expand **General** and select **Existing Projects into Workspace**, then click **Next**.
@@ -77,7 +77,7 @@ All IDE projects for EMSK 1.1 are configured to target the ARC EM6 configuration
     The list of embARC example projects appear in the **Projects** section of the dialog.
 6.  Select the example that named `emsk_contiki_sensor` and click **Finish**.
      Importing may take several minutes, so it fastest to only import the desired projects.
-     ![Importing Projects](images/gnu_linux_import.png)
+     ![Importing Projects](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_linux_import.png)
 7.  Confirm that the `emsk_contiki_sensor` example project appears in the **Project Explorer** on the left.
 
 #### Building the Project
@@ -85,7 +85,7 @@ All IDE projects for EMSK 1.1 are configured to target the ARC EM6 configuration
 1.  In the **Project Explorer**, find the `emsk_contiki_sensor` project in the list.
 2.  If the project is closed (small icon showing a closed folder), double-click on the project name to open it.
 3.  Right-click on the project name, and select **Build Configurations** \> **Set Active**\> **arcem11d**.
-     ![Setting the Active Build Configuration](images/gnu_linux_bld_config.png)
+     ![Setting the Active Build Configuration](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_linux_bld_config.png)
 4.  Right-click **emsk\_contiki\_sensor** in the **Project Explorer** and choose **Clean Project**.
 5.  Click the **Console** tab at the bottom of the screen to see the build progress.
 6.  Right-click **emsk\_contiki\_sensor** in the **Project Explorer** and choose **Build Project**.
@@ -96,14 +96,14 @@ All IDE projects for EMSK 1.1 are configured to target the ARC EM6 configuration
      The **Debug Configurations** dialog appears.
 2.  Select **emsk\_contiki\_sensor-arcem11d** from the list under **ARC C/C++ Applications** and check the OpenOCD binary path and configuration file path by selecting **Debugger** \> **Gdbserver Settings**.
      For example, if you installed ARC GNU toolkit(2015.06 or later) in `/home/yourname/arc_gnu/`, the selected OpenOCD configuration file is `/home/yourname/arc_gnu/share/openocd/scripts/board/snps_em_sk_v1.cfg` if you are using EMSK 1.1, or `/home/yourname/arc_gnu/share/openocd/scripts/board/snps_em_sk.cfg` if you are using EMSK 2.0 or later.
-     ![Debug Configurations](images/gnu_linux_dbg_configs.png)
+     ![Debug Configurations](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_linux_dbg_configs.png)
 3.  If you made OpenOCD configuration changes, click **Apply**.
 4.  Click **Debug**.
 5.  Confirm that the **Debug** perspective opens and that execution has stopped at **main()**.
 6.  Click the **Resume** button (green arrow with yellow bar) on the toolbar to start program execution.
     You should see messages in the IDE Console view indicating a successful target connection.
 7.  Go to your terminal window and confirm that you see the "Powered By embARC" banner and example print messages.
-     ![Successsful Run](images/gnu_linux_success.png)
+     ![Successsful Run](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_linux_success.png)
 8.  Experiment with the buttons, LEDs, and temperature sensor (touch the sensor with your finger to change the temperature) to confirm that GPIO and the temperature sensor are working.
      Button 1 is the button labeled 'L,' button 2 is the button labeled 'R,' and button 3 is the button above the 'A' in the ARC logo.
 9.  When you are finished, click the red **Terminate** button on the toolbar and return to the **C/C++** perspective.
@@ -119,10 +119,10 @@ The embARC Software includes a folder called `example` containing all the source
 1.  Open a Linux terminal, and install the *minicom* tool if it is not already installed, you can also use other UART terminal tools such as *putty* or *ckermit*.
      For information on how to use the **minicom** tool, see [How to use Minicom](https://help.ubuntu.com/community/Minicom).
 2.  Open **minicom** with UART/COM port where you connected the USB JTAG cable.
-     ![minicom Startup Screen](images/minicom_launch.png)
-3.  Open another Linux terminal, and `cd` to the Contiki sensor example folder: `<embARC ROOT>/example/emsk/contiki/sensor`. ![Changing to the Sensor Example Folder](images/linux_cd_to_sensor.png)
+     ![minicom Startup Screen](images/getting_started_with_embarc_osp/gnu_on_linux_2017/minicom_launch.png)
+3.  Open another Linux terminal, and `cd` to the Contiki sensor example folder: `<embARC ROOT>/example/emsk/contiki/sensor`. ![Changing to the Sensor Example Folder](images/getting_started_with_embarc_osp/gnu_on_linux_2017/linux_cd_to_sensor.png)
 4.  Type the following command to build the Contiki sensor example for ARC EM11D on the EMSK v2.2: `make BD_VER=22 CUR_CORE=arcem11d TOOLCHAIN=gnu`
-     ![Build Progress on the Command Line](images/linux_gnu_build_progress.png)
+     ![Build Progress on the Command Line](images/getting_started_with_embarc_osp/gnu_on_linux_2017/linux_gnu_build_progress.png)
      The build progress is displayed.
 
 #### Running the Application
@@ -130,7 +130,7 @@ The embARC Software includes a folder called `example` containing all the source
 1.  Type the following command to run the Contiki sensor example in command line:
      `make BD_VER=22 CUR_CORE=arcem11d TOOLCHAIN=gnu -j4 run`
      The application launches in the terminal, and you see the "Powered By embARC" banner and example print messages.
-     ![Command-Line Run](images/gnu_linux_cl_run.png)
+     ![Command-Line Run](images/getting_started_with_embarc_osp/gnu_on_linux_2017/gnu_linux_cl_run.png)
 2.  Experiment with the buttons, LEDs, and temperature sensor (touch the sensor with your finger to change the temperature) to confirm that GPIO and the temperature sensor are working.
      Button 1 is the button labeled 'L,' button 2 is the button labeled 'R,' and button 3 is the button above the 'A' in the ARC logo.
 3.  When you are finished, press CTRL + c in the terminal where the command is being executed. Enter 'q' and press enter to exit the debugger.

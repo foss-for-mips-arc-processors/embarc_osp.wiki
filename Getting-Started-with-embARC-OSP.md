@@ -11,7 +11,4 @@ A set of getting started guides for different combinations of development tools 
 
 ### Note: The following pages are available for embARC 2017.03.
 
-- [Getting Started with embARC Software with GNU Tools on Windows for embARC](Getting-Started-with-embARC-Using-GNU-on-Windows-2017)
-- [Getting Started with embARC Software with MetaWare Tools on Windows](Getting-Started-with-embARC-Using-MetaWare-on-Windows-2017)
-- [Getting Started with embARC Software with GNU Tools on Linux](Getting-Started-with-embARC-Using-GNU-on-Linux-2017)
-- [Getting Started with embARC Software with MetaWare Tools on Linux](Getting-Started-with-embARC-Using-MetaWare-on-Linux-2017)
+- [Getting Started with embARC 2017.03](Getting-Started-with-embARC-OSP-2017)
