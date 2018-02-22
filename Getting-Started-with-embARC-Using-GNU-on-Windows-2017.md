@@ -18,7 +18,7 @@ This section tells you how to download and install the embARC Open Software Plat
 1.  To download the embARC Software, visit our [User Forums](https://forums.embarc.org/discussion/52/embarc-open-software-platform-download#latest) section and create an account to access the download location.
 2.  Unzip the software to your preferred location, such as `C:\ARC`.
     This step creates a subfolder called `embARC`. \
-     ![Installed embARC Directory](images/dir_str.png)
+     ![Installed embARC Directory](images/getting_started_with_embarc_osp/gnu_on_windows_2017/dir_str.png)
 
 Note: There should be no whitespace in the path to the embARC location. Whitespace causes problems when you build the examples using the provided makefiles.
 
@@ -27,7 +27,7 @@ Note: There should be no whitespace in the path to the embARC location. Whitespa
 Prebuilt versions of the ARC GNU tools are available from the GitHub website.
 
 1.  Download the latest release installer from <https://github.com/foss-for-synopsys-dwc-arc-processors/toolchain/releases>. \
-     ![GNU Toolchain for ARC Download Page](images/gnu_download.png)
+     ![GNU Toolchain for ARC Download Page](images/getting_started_with_embarc_osp/gnu_on_windows_2017/gnu_download.png)
 2.  Run the installer and install the IDE in default location: `C:\arc_gnu`
      **Note:** This location is required for the example scripts to run properly.
 
@@ -62,12 +62,12 @@ All IDE projects for EMSK 1.1 are configured to target the ARC EM6 configuration
 
 The embARC Software includes a folder called `ide_projects`, with subfolders for the supported EM Starter Kit versions, subdivided into each toolchain:
 
-![Example Projects](images/ide_projs.png)
+![Example Projects](images/getting_started_with_embarc_osp/gnu_on_windows_2017/ide_projs.png)
 
 Importing may take several minutes, so it is best to import only a few projects at one time. These instructions use the Contiki projects.
 
 1.  Locate the **ARC GNU IDE** folder in your **Start** menu and click the Eclipse icon to launch the IDE. \
-    ![GNU Eclipse Launch Icon](images/launch_gnu.png)
+    ![GNU Eclipse Launch Icon](images/getting_started_with_embarc_osp/gnu_on_windows_2017/launch_gnu.png)
 2.  In the **Workspace Launcher** dialog that appears, select the workspace location `ide_projects/emsk_22/gnu`.
 3.  Select the **File** menu and navigate down to **Import...**
 4.  Expand **General** and select **Existing Projects into Workspace**, then click **Next**.
@@ -81,10 +81,10 @@ Importing may take several minutes, so it is best to import only a few projects 
 
 1.  Launch the IDE and select the workspace where you previously imported embARC projects for your EMSK version and toolchain.
 2.  In the **Project Explorer**, find the `emsk_contiki_sensor` project in the list. \
-    ![Contiki Sensor Project](images/contiki_sensor_proj.png)
+    ![Contiki Sensor Project](images/getting_started_with_embarc_osp/gnu_on_windows_2017/contiki_sensor_proj.png)
 3.  If the project is closed (small icon showing a closed folder), double-click on the project name to open it.
 4.  Right click on the project name, then select **Build Configurations-\>Set Active-\>arcem7d**. \
-    ![Set Active Build Configuration](images/set_active.png)
+    ![Set Active Build Configuration](images/getting_started_with_embarc_osp/gnu_on_windows_2017/set_active.png)
 5.  Right-click on **emsk\_contiki\_sensor** in the **Project Explorer** and choose **Clean Project**.
 6.  Click on **Console** tab on the bottom of the screen to see the progress.
 7.  Right-click on **emsk\_contiki\_sensor** in the **Project Explorer** and choose **Build Project**.
@@ -94,11 +94,11 @@ Importing may take several minutes, so it is best to import only a few projects 
 1.  Right click on the project name, then select **Debug As \> Debug Configurations...**.
      The **Debug Configurations** dialog appears.
 2.  Select **emsk\_contiki\_sensor-arcem7d** from the list under **ARC C/C++ application** and click **Debug**. \
-    ![Debug Configurations Dialog](images/debug_as.png)
+    ![Debug Configurations Dialog](images/getting_started_with_embarc_osp/gnu_on_windows_2017/debug_as.png)
 3.  Confirm that the **Debug** perspective opens (if not, select the **Debug** perspective manually to see why not) and that execution has stopped at **main()**.
 4.  Click the **Resume** button (green arrow with yellow bar) on the toolbar to start program execution.
 5.  Go to terminal window and confirm that you see the "Powered By embARC" banner and example print messages. \
-    ![Powered By embARC](images/poweredBy.png)
+    ![Powered By embARC](images/getting_started_with_embarc_osp/gnu_on_windows_2017/poweredBy.png)
 6.  Experiment with the buttons/LEDs/temperature sensor (touch it with your finger to change temperature) to confirm GPIO and the temperature sensor are working.
 7.  When finished, click the red **Terminate** button on the toolbar and return to the **C/C++ Perspective**.
 
@@ -125,12 +125,12 @@ By default, the example makefiles use the MetaWare debugger. You can invoke GDB 
 1.  At a new command prompt, change directory to `embARC\example\emsk\contiki\sensor`.
 2.  Type `make BD_VER=22 CUR_CORE=arcem11d TOOLCHAIN=gnu run`
 
-![GNU Command-Line Debug](images/gnu_cl_debug.png)
+![GNU Command-Line Debug](images/getting_started_with_embarc_osp/gnu_on_windows_2017/gnu_cl_debug.png)
 
 #### Testing the Application
 
 1.  Go to PuTTY and confirm that you see the "Powered By embARC" screen. \
-    ![Powered By embARC](images/poweredBy.png)
+    ![Powered By embARC](images/getting_started_with_embarc_osp/gnu_on_windows_2017/poweredBy.png)
 2.  Experiment with the buttons to confirm GPIO and the temperature sensor are working.
 
 For details on building and running your own applications, see also the ARC GNU documentation in `arc_gnu/share/doc`.
